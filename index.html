@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Meu Treino">
+  <meta name="theme-color" content="#0f1216">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="apple-touch-icon" href="icone-180.png">
+  <link rel="icon" href="icone-192.png">
+  <link rel="stylesheet" href="estilo.css">
+  <title>Meu Treino</title>
+</head>
+<body>
+  <header id="topo"><h1 id="titulo">Treinos</h1></header>
+  <main id="conteudo"></main>
+  <nav id="abas">
+    <button data-aba="treinos" class="ativa"><b>🏋️</b><span>Treinos</span></button>
+    <button data-aba="calendario"><b>📅</b><span>Calendário</span></button>
+    <button data-aba="avaliacoes"><b>📏</b><span>Avaliações</span></button>
+    <button data-aba="dados"><b>💾</b><span>Backup</span></button>
+  </nav>
+  <div id="modal" hidden></div>
+  <script type="module" src="app.js"></script>
+</body>
+</html>
